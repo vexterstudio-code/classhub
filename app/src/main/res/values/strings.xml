@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">کلاس‌هاب</string>
+    <string name="app_tagline">تمام مطالب کلاس، یک‌جا و همیشه در دسترس</string>
+    <string name="school_default">دبیرستان شهید رجایی</string>
+    <string name="class_default">کلاس هشتم دو</string>
+    <string name="academic_year_default">۱۴۰۵–۱۴۰۶</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_virtual_class">کلاس مجازی</string>
+    <string name="nav_homework">تکالیف</string>
+    <string name="nav_news">اخبار</string>
+    <string name="nav_search">جستجو</string>
+    <string name="nav_admin">پنل مدیریت</string>
+    <string name="nav_admin_active">مدیریت سایت</string>
+    <string name="cd_open_menu">باز کردن منو</string>
+    <string name="cd_close_menu">بستن منو</string>
+    <string name="cd_hero_image">فضای مطالعه و یادگیری کلاس هشتم دو دبیرستان شهید رجایی</string>
+    <string name="cd_close">بستن</string>
+    <string name="cd_download">دانلود</string>
+    <string name="cd_search">جستجو</string>
+    <string name="cd_send">ارسال</string>
+    <string name="cd_add_image">افزودن تصویر</string>
+    <string name="cd_add_file">افزودن فایل</string>
+    <string name="cd_add_link">افزودن لینک</string>
+</resources>

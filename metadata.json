@@ -1,0 +1,6 @@
+{
+  "name": "ClassHub - کلاس‌هاب",
+  "description": "تمام مطالب کلاس، یک‌جا و همیشه در دسترس — سامانه جامع مدیریت محتوای آموزشی پایه هشتم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

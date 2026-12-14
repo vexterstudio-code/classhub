@@ -1,11 +1,26 @@
-<div align="center">
+# ClassHub (کلاس‌هاب) — Android
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+پورت بومی اندروید (Kotlin + Jetpack Compose + Material 3) از سامانه مدیریت محتوای آموزشی **کلاس‌هاب** برای دانش‌آموزان و مدیران کلاس.
 
-  <h1>Built with AI Studio</h2>
+## امکانات اصلی
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **سه بخش اصلی خبرخوانی و محتوای کلاسی**:
+  - **کلاس مجازی**: مطالب تدریس‌شده معلم‌ها در گروه شاد، تصاویر تخته و فایل‌های درسی به ترتیب روز و تاریخ شمسی.
+  - **تکالیف**: تکالیف روزمره با تاریخ دقیق، توضیحات، تصاویر و فایل‌های تمرینی قابل دانلود.
+  - **اخبار**: اطلاعیه‌ها، رویدادها و اخبار دبیرستان.
+- **قالب‌بندی متن و مدیا درون‌برنامه‌ای**:
+  - پشتیبانی از نشانه‌گذاری متن (`**بولد**`, `*ایتالیک*`, `__زیرخط__`, `~~خط‌خورده~~`, `==هایلایت==`, `` `کد` ``).
+  - نمایش تصاویر با لایت‌باکس، پخش بومی ویدیو و صوت با Media3 (ExoPlayer)، و ذخیره/نمایش فایل‌ها با Storage Access Framework و FileProvider.
+- **جستجوی سراسری و محتوای ساختاریافته**:
+  - جستجو در پیام‌های کلاس مجازی، تکالیف، اخبار، درس‌ها، فصل‌ها، مطالب چندبلوکی و اطلاعیه‌ها.
+- **پنل مدیریت و پشتیبان‌گیری**:
+  - راه‌اندازی اولیه حساب مدیر یا ورود با رمز محیطی (`ADMIN_PASSCODE`).
+  - نوار ارسال پیام به سبک تلگرام (انتخاب تصویر با Android Photo Picker، انتخاب فایل با SAF، افزودن لینک، پاسخ/ریپلای، ویرایش، حذف و نوار ابزار قالب‌بندی متن).
+  - مدیریت کتابخانه فایل‌ها، تنظیمات کلاس، و خروجی/بازیابی فایل پشتیبان ZIP سازگار با ساختار `data/*.json` و `uploads/*` نسخه وب کلاس‌هاب.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## ساختار فنی
 
-</div>
+- **UI**: Jetpack Compose, Material Design 3, RTL Layout, فونت فارسی `Vazirmatn`
+- **Navigation**: Type-safe Navigation Compose با `@Serializable` و چیدمان تطبیقی (`NavigationBar` / `NavigationRail`)
+- **Database**: Room (`ClassHubDatabase`) با ذخیره‌سازی محلی فایل‌ها در `filesDir/uploads`
+- **Media**: Coil و AndroidX Media3 ExoPlayer
